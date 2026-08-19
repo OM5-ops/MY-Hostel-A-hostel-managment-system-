@@ -1,0 +1,27 @@
+{
+  "overview": "MyHostel is a smart hostel management system with 10 pages covering everything from a public landing page to admin dashboards for rooms, students, fees, complaints, and analytics — plus a student self-service portal.",
+  "features": [
+    "Landing page with hero, features grid, stats, testimonials, and CTA",
+    "Admin dashboard with KPI cards, room occupancy overview, and activity feed",
+    "Room management with grid view, filters, add/edit modal, and detail panel",
+    "Student management with searchable table, add/edit drawer, and profile modal",
+    "Fee management with summary cards, records table, and payment modal",
+    "Complaints & feedback with Kanban board (Open/In Progress/Resolved)",
+    "Reports & analytics with Recharts line, donut, and bar charts",
+    "Settings page with hostel profile, account, notifications, and appearance",
+    "Student portal with fee history, complaint submission, and status tracking",
+    "404 error page with friendly illustration"
+  ],
+  "category": "productivity",
+  "tags": [
+    "hostel",
+    "management",
+    "dashboard",
+    "admin",
+    "students",
+    "fees",
+    "complaints",
+    "analytics"
+  ],
+  "last_updated": "2026-04-14T09:33:50.933Z"
+}
